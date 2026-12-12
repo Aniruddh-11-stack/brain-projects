@@ -1,0 +1,26 @@
+{
+ "simple": {
+  "variant": "full signal",
+  "penalty": 0.03,
+  "validation": {
+   "top1": 10.7,
+   "top5": 29.599999999999998
+  }
+ },
+ "model": {
+  "variant": "tokens",
+  "penalty": 1.0,
+  "validation": {
+   "top1": 10.75,
+   "top5": 30.65
+  }
+ },
+ "both": {
+  "variant": "tokens + full signal",
+  "penalty": 1.0,
+  "validation": {
+   "top1": 10.7,
+   "top5": 31.65
+  }
+ }
+}

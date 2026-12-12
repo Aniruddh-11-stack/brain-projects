@@ -8,7 +8,7 @@ These three projects try it with a free AI model from Meta, on an ordinary lapto
 |---|---|---|---|
 | 1 | [Sounds and patterns](#project-1-sounds-and-patterns) | Which sound or pattern did the person get? | **Done** |
 | 2 | [Sleep stages](#project-2-sleep-stages) | How little equipment do you need to track sleep? | **Done** |
-| 3 | Image search | Which picture was the person looking at? | Planned |
+| 3 | Image search | Which picture was the person looking at? | In progress |
 
 ---
 
