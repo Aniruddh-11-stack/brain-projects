@@ -1,0 +1,2690 @@
+[
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.5194192377495462
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.52994555353902
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.5257713248638839
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.46364186327888685
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.45341802782819113
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.4811857229280096
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.4848154869933454
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.4328493647912885
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.4568663036902601
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.48124621899576525
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.47078039927404725
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.49503932244404114
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.5194192377495462
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.52994555353902
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.5257713248638839
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6128251663641863
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.6266787658802178
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.6856019358741682
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.49848759830611006
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.5156684815486994
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.5158499697519661
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.5366001209921356
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.5157894736842106
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.5155474894131882
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.5088929219600725
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.5157894736842106
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.5609195402298851
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6093163944343618
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.6750756200846946
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.6715063520871143
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6509981851179674
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.695825771324864
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.7164549304295221
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.5852389594676346
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.6196612220205686
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.6266182698124622
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.6403508771929824
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.6814277071990321
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.6749546279491834
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.5989715668481549
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.6197217180883243
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.6782214156079854
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6128251663641864
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.6889897156684816
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7026013309134906
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6542649727767695
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.650756200846945
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.6923169993950393
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.6679975801572897
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.6954627949183303
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.6748941318814277
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.6715063520871143
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.7926194797338174
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.7578947368421053
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.6888687235329704
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.7545069570477918
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.7337568058076226
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6750756200846946
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.7267997580157288
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7648517846339987
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6818511796733213
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.7026618269812461
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.740713853599516
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.6957047791893527
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.7026013309134906
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.7370840895341804
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.6578342407743497
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.6991530550514217
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.719903206291591
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.6889897156684814
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.7096188747731398
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.7752571082879613
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6576527525710829
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.712885662431942
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.744162129461585
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 60,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.7130066545674533
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 60,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.7579552329098609
+ },
+ {
+  "experiment": "sensors",
+  "device": "eeg",
+  "amount": 60,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.7647912885662432
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.3044767090139141
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.30096793708408953
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.4049606775559589
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.2699939503932245
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.22843315184513005
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.373805202661827
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.3149425287356321
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.31845130066545674
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.39794313369630974
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.28693284936479124
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.3041742286751361
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.442528735632184
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.3252268602540835
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.3079854809437387
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.3601935874168179
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.352994555353902
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.3840290381125227
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.4571082879612825
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.3565033272837265
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.3425892316999395
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.45650332728372656
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.31149425287356325
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.34591651542649726
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.4845130066545674
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.3355111917725348
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.26987295825771324
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.42226255293405923
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.3392619479733817
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.3565033272837265
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.44343617664851787
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.43248638838475506
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.39764065335753174
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.5404113732607381
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.3598306110102843
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.3425287356321839
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.48433151845130074
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.41899576527525717
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.40889292196007254
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.5506352087114338
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.43254688445251055
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.40846944948578334
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.5678160919540229
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.4359951603145795
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.3769509981851179
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.5534785238959469
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.4777979431336963
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.48100423472474285
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.5849364791288567
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.4711433756805807
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.4571082879612825
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.6160919540229886
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.5294010889292197
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.48112522686025405
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.6749546279491834
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.5016938898971567
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.4912885662431942
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.6470659407138536
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.47416817906836056
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.47392619479733816
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.6090744101633394
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6194797338173019
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.6435571687840291
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.705989110707804
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.6644283121597095
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.6852994555353902
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.7268602540834846
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.647307924984876
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.6887477313974592
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.7404718693284936
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.6436781609195401
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.661222020568663
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.7026618269812464
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6334543254688445
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.6647307924984875
+ },
+ {
+  "experiment": "examples",
+  "device": "eeg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7163339382940108
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.41875378100423477
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.4152450090744101
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.42565033272837266
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.3249848759830611
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.3560193587416817
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.39443436176648516
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.5159709618874773
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.5263762855414399
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.547307924984876
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.33581367211131274
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.3565638233514821
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.31464004839685417
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.45009074410163336
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.42891712038717483
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.4221415607985481
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.46364186327888685
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.48790078644888074
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.5017543859649123
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.4461584996975197
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.40804597701149425
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.44652147610405324
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.5364186327888687
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.5294615849969752
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.512280701754386
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.484271022383545
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.47059891107078045
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.4047186932849365
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.5607985480943739
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.5330308529945553
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 4,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.4844525105868119
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.6231094978826376
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.643859649122807
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.609437386569873
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.5537205081669692
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.5297035692679976
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.6021778584392015
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.6266787658802178
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.5849969751966123
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.6334543254688445
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.6434966727162734
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.6193587416817906
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.6436176648517847
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.5264367816091954
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.5955837870538415
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 8,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.5956442831215971
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.7511191772534784
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.7718088324258923
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.7925589836660617
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.7926194797338172
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.7407743496672716
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.802843315184513
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.5954627949183303
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.6473684210526316
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.6370840895341803
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.7616454930429521
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.7407743496672716
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.8237749546279491
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.7614035087719297
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.7302480338777979
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 16,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7615849969751967
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.7304295220810647
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.7234724742891712
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.7615849969751965
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.7546884452510587
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.768723532970357
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.8240169388989715
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.8548699334543255
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.8376285541439806
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.8755595886267393
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.8099818511796734
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.7960677555958864
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.8516031457955233
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.778584392014519
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.8096793708408955
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 32,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.875741076830006
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.865275257108288
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.8894736842105262
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.8758015728977616
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.8515426497277676
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.8582577132486389
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.8963097398669087
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.7856624319419238
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.7683000604960678
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.872171808832426
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.8235329703569269
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.8339382940108893
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.8687235329703569
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.8098608590441622
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.8098608590441622
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 64,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.8515426497277678
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.8859044162129461
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.8961887477313975
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.9240774349667273
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.889534180278282
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.8754385964912281
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.8963702359346643
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.882456140350877
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.892800967937084
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.9102843315184513
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.8584996975196612
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.8791893526920749
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.9068360556563825
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.8653357531760436
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.889534180278282
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 128,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.9068360556563823
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 306,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.8790683605565638
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 306,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.9102238354506957
+ },
+ {
+  "experiment": "sensors",
+  "device": "meg",
+  "amount": 306,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.9309739866908651
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.34948578342407743
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.37017543859649116
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.4667271627344222
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.3355111917725348
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.33563218390804594
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.40822746521476094
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.3494857834240774
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.35311554748941315
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.40508166969147
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.37356321839080453
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.3389594676346038
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.3736842105263158
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.3354506957047792
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.37011494252873567
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 2,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.4358741681790684
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.49467634603750765
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.4875378100423472
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.5883847549909256
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.42583182093163946
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.47102238354506965
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.5434966727162733
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.48112522686025405
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.4846944948578343
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.550151240169389
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.4360556563823351
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.446400483968542
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.5434361766485178
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.4637628554143981
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.5259528130671506
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 5,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.5646702964307321
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.5605565638233514
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.6403508771929824
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.7267997580157288
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.5953418027828192
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.6230490018148821
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.6370840895341804
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.6333333333333333
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.6229885057471264
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.6955232909860859
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.5951603145795523
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.6503932244404114
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.6992740471869329
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6332123411978221
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.6782214156079854
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 10,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7057471264367815
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.744162129461585
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.7821536600120991
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.8167574107683
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.8030852994555353
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.7995160314579552
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.8133696309739866
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.7335753176043557
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.7751361161524501
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.7924379915305504
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.7303085299455535
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.7683605565638234
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.7578342407743497
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.6819116757410769
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.7339382940108893
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 20,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.7581367211131276
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 0,
+  "accuracy": 0.8548699334543255
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 0,
+  "accuracy": 0.899697519661222
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 0,
+  "accuracy": 0.9067755595886267
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 1,
+  "accuracy": 0.8410768300060496
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 1,
+  "accuracy": 0.8652147610405324
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 1,
+  "accuracy": 0.8688445251058681
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 2,
+  "accuracy": 0.8549304295220811
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 2,
+  "accuracy": 0.9030852994555353
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 2,
+  "accuracy": 0.8825771324863885
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 3,
+  "accuracy": 0.8307320024198427
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 3,
+  "accuracy": 0.8583182093163945
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 3,
+  "accuracy": 0.8792498487598305
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal",
+  "repeat": 4,
+  "accuracy": 0.8411373260738051
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "signal, 50 ms bins",
+  "repeat": 4,
+  "accuracy": 0.8791893526920751
+ },
+ {
+  "experiment": "examples",
+  "device": "meg",
+  "amount": 40,
+  "input": "model",
+  "repeat": 4,
+  "accuracy": 0.8964912280701753
+ }
+]

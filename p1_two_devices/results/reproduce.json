@@ -1,0 +1,86 @@
+[
+ {
+  "device": "eeg",
+  "task": "4 stimuli",
+  "input": "signal",
+  "ours": 68.2,
+  "published": 68.2
+ },
+ {
+  "device": "eeg",
+  "task": "4 stimuli",
+  "input": "model",
+  "ours": 76.8,
+  "published": 77.9
+ },
+ {
+  "device": "eeg",
+  "task": "tone side",
+  "input": "signal",
+  "ours": 55.9,
+  "published": 55.9
+ },
+ {
+  "device": "eeg",
+  "task": "tone side",
+  "input": "model",
+  "ours": 66.2,
+  "published": 68.3
+ },
+ {
+  "device": "eeg",
+  "task": "checkerboard side",
+  "input": "signal",
+  "ours": 77.1,
+  "published": 77.1
+ },
+ {
+  "device": "eeg",
+  "task": "checkerboard side",
+  "input": "model",
+  "ours": 91.0,
+  "published": 90.3
+ },
+ {
+  "device": "meg",
+  "task": "4 stimuli",
+  "input": "signal",
+  "ours": 87.2,
+  "published": 87.2
+ },
+ {
+  "device": "meg",
+  "task": "4 stimuli",
+  "input": "model",
+  "ours": 92.7,
+  "published": 91.0
+ },
+ {
+  "device": "meg",
+  "task": "tone side",
+  "input": "signal",
+  "ours": 80.7,
+  "published": 80.7
+ },
+ {
+  "device": "meg",
+  "task": "tone side",
+  "input": "model",
+  "ours": 89.7,
+  "published": 89.7
+ },
+ {
+  "device": "meg",
+  "task": "checkerboard side",
+  "input": "signal",
+  "ours": 87.5,
+  "published": 87.5
+ },
+ {
+  "device": "meg",
+  "task": "checkerboard side",
+  "input": "model",
+  "ours": 93.7,
+  "published": 93.7
+ }
+]
