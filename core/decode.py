@@ -32,7 +32,7 @@ def scores(features, labels, splits, metric=None):
 def blocked_splits(n, folds=5, gap=2):
     """Contiguous test blocks, dropping ``gap`` trials on each side from training.
 
-    Trials come about every 0.75 s but windows last 1 s, so shuffled folds put
+    Trials come about every 0.7 s but windows last 1 s, so shuffled folds put
     overlapping signal in train and test. These do not.
     """
     for block in np.array_split(np.arange(n), folds):

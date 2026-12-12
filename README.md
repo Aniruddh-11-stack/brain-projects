@@ -16,31 +16,55 @@ These three projects try it with a free AI model from Meta, on an ordinary lapto
 **In one line:** Meta's model helps a lot when you have few examples to learn from, and
 only a little when you have plenty.
 
-## Situation
+## First, what does the data look like?
 
-Brain recordings are noisy, and labelled examples are slow and costly to collect. Meta
-released an AI model that had already learned from a huge number of brain recordings. The
-promise is that it needs fewer new examples. We wanted to see if that holds up.
+One person sat still for about **4 and a half minutes** while sounds and pictures came one
+after another, roughly every 0.7 seconds. Each time, it was one of four things:
 
-We used a public recording of **one person**. 289 times, they got one of four things:
+| What happened | Times |
+|---|--:|
+| 🔊 Tone in the **left** ear | 72 |
+| 🔊 Tone in the **right** ear | 73 |
+| 🏁 Checkerboard on the **left** | 73 |
+| 🏁 Checkerboard on the **right** | 71 |
+| **Total** | **289** |
 
-- a tone in the **left** ear or the **right** ear
-- a checkerboard on the **left** or the **right**
+Two devices recorded the person's brain the whole time:
 
-Two devices recorded their brain at the same time:
+- **EEG:** 60 electrodes on the scalp, measuring electrical activity
+- **MEG:** a large scanner with 306 sensors around the head, measuring magnetic fields
 
-| Device | What it measures | Sensors |
-|---|---|--:|
-| **EEG** | Electrical activity, with electrodes on the scalp | 60 |
-| **MEG** | Magnetic fields, with a large scanner around the head | 306 |
+Here are 5 seconds of the real recording:
 
-This is the person's average brain response to each one:
+![Five seconds of EEG and MEG signals, with a coloured line at each tone or checkerboard and one shaded second](p1_two_devices/results/data.png)
+
+*Each grey line is one sensor. Each coloured line is the moment something was played or
+shown. The sharp spikes about once a second in MEG are most likely the heartbeat.*
+
+**One example** is the second after a coloured line, like the shaded part. The computer gets
+only the grey lines and has to say what the coloured line was:
+
+| One example | |
+|---|---|
+| **Input** | 1 second of signal: 200 readings from each sensor |
+| **Answer** | left tone, right tone, left checkerboard or right checkerboard |
+
+You can't see the answer by eye, because the brain's reaction is buried in other activity.
+Averaging about 70 examples of the same kind brings it out:
 
 ![Head maps of the average EEG and MEG response to each of the four stimuli](p1_two_devices/results/responses.png)
 
 *Each circle is a head seen from above, nose at the top. Red and blue are opposite signs of
-the signal. The checkerboards light up the back of the head on the opposite side. The two
+the signal. The checkerboards show up at the back of the head, on the opposite side. The two
 tones look almost the same on EEG, so they should be harder to tell apart.*
+
+The computer has no such help: it must answer from **one** example at a time.
+
+## Situation
+
+Labelled examples like these are slow and costly to collect. Meta released an AI model that
+had already learned from a huge number of other brain recordings. The promise is that it
+needs fewer new examples. We wanted to see if that holds up.
 
 ## Task
 
@@ -126,6 +150,7 @@ $env:PYTHONPATH = "."
 .venv\Scripts\python.exe p1_two_devices\experiments.py   # fewer sensors, fewer examples
 .venv\Scripts\python.exe p1_two_devices\plot.py          # accuracy chart
 .venv\Scripts\python.exe p1_two_devices\figures.py       # head maps and mistake tables
+.venv\Scripts\python.exe p1_two_devices\data_figure.py   # the 5 seconds of recording
 .venv\Scripts\python.exe -m pytest -q tests              # checks
 ```
 
@@ -140,7 +165,7 @@ $env:PYTHONPATH = "."
   regression, its strength chosen inside the training data.
 - **Simple method:** the signal averaged in 50 ms steps. The chart also shows the raw signal.
 - **Splits:** 5 separate stretches of the recording, dropping 2 trials on each side. Trials
-  come about every 0.75 s but windows last 1 s, so shuffled trials would share signal.
+  come about every 0.7 s but windows last 1 s, so shuffled trials would share signal.
 - **Fewer sensors:** removed before the model, which mixes sensors together. Chosen to spread
   over the head, never by how well they decode.
 - **Shaded bands:** lowest to highest over 5 random sensor layouts or sets of examples, on
