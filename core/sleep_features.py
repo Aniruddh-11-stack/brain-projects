@@ -5,6 +5,9 @@ import torch
 from core.features import CACHE, _encoder, prepare
 from core.sleep_data import CHANNELS, EPOCH, load_night
 
+# Channel sets: all four, one front-and-back pair, and each channel alone.
+SETS = [tuple(CHANNELS), ("F4", "O2"), *((c,) for c in CHANNELS)]
+
 BANDS = {"delta": (0.5, 4), "theta": (4, 8), "alpha": (8, 12), "sigma": (12, 16), "beta": (16, 30)}
 
 
@@ -18,23 +21,31 @@ def band_powers(x, rate=200):
 
 
 def night_features(night, size="tiny", channels=tuple(CHANNELS)):
-    """``labels``, and ``model`` and ``bands`` (epochs, channels, features).
+    """``labels``, and (epochs, channels, features) arrays for one channel set.
 
-    Channels are dropped before the encoder, as it mixes information across them.
-    Tokens are averaged over the 30 s, which keeps the whole dataset small on disk.
+    ``model`` and ``spread`` are the mean and standard deviation of the frozen tokens
+    over the 30 s; ``bands`` are band powers. Channels are dropped before the encoder, as
+    it mixes information across them; the preprocessing before it treats each one alone.
+    All of ``SETS`` are computed in one pass, as the preprocessing is the slow part.
     """
-    file = CACHE / f"hmc_{night}_{size}_{'-'.join(channels)}.npz"
-    if not file.exists():
+    name = lambda chosen: CACHE / f"hmc_{night}_{size}_{'-'.join(chosen)}_v2.npz"
+    if not all(name(chosen).exists() for chosen in SETS):
         raw, starts, labels = load_night(night)
         signals = CACHE / f"hmc_{night}_eeg_{size}_{EPOCH}s_inputs.npz"
         inputs = prepare(raw, starts, "eeg", size, EPOCH, tag=f"hmc_{night}")
         signals.unlink(missing_ok=True)  # ~90 MB a night, and quick to rebuild
-        picked = [raw.ch_names.index(c) for c in channels]
-        x = inputs["x"][:, picked]
-        positions = inputs["channel_positions"][:, picked]
-        with torch.no_grad():
-            tokens = _encoder(size, "eeg")(x=torch.from_numpy(x), channel_positions=torch.from_numpy(positions))
-        tokens = tokens.reshape(len(x), len(channels), -1, tokens.shape[-1]).mean(2)
-        np.savez(file, model=tokens.float().numpy(), bands=band_powers(x), labels=labels)
-    with np.load(file) as saved:
+        for chosen in SETS:
+            picked = [raw.ch_names.index(c) for c in chosen]
+            x, positions = inputs["x"][:, picked], inputs["channel_positions"][:, picked]
+            means, spreads = [], []
+            for part in np.array_split(np.arange(len(x)), max(1, len(x) // 128)):
+                with torch.no_grad():
+                    tokens = _encoder(size, "eeg")(x=torch.from_numpy(x[part]),
+                                                   channel_positions=torch.from_numpy(positions[part]))
+                tokens = tokens.float().reshape(len(part), len(chosen), -1, tokens.shape[-1])
+                means.append(tokens.mean(2).cpu().numpy())
+                spreads.append(tokens.std(2).cpu().numpy())
+            np.savez(name(chosen), model=np.concatenate(means), spread=np.concatenate(spreads),
+                     bands=band_powers(x), labels=labels)
+    with np.load(name(channels)) as saved:
         return {k: saved[k] for k in saved.files}

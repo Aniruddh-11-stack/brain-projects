@@ -1,0 +1,172 @@
+{
+ "F4-C4-O2-C3|1": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 1000,
+   "validation": 51.95
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 10000,
+   "validation": 58.14
+  },
+  "both": {
+   "scaling": "mean+spread+bands, per night",
+   "alpha": 10000,
+   "validation": 58.28
+  }
+ },
+ "F4-C4-O2-C3|3": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 100,
+   "validation": 59.42
+  },
+  "model": {
+   "scaling": "mean, per night",
+   "alpha": 1000,
+   "validation": 64.72
+  },
+  "both": {
+   "scaling": "mean+bands, per night",
+   "alpha": 1000,
+   "validation": 65.11
+  }
+ },
+ "F4-C4-O2-C3|10": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 100,
+   "validation": 62.84
+  },
+  "model": {
+   "scaling": "mean, per night",
+   "alpha": 1000,
+   "validation": 70.0
+  },
+  "both": {
+   "scaling": "mean+bands, per night",
+   "alpha": 1000,
+   "validation": 70.49
+  }
+ },
+ "F4-C4-O2-C3|30": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 100,
+   "validation": 64.19
+  },
+  "model": {
+   "scaling": "mean, per night",
+   "alpha": 1000,
+   "validation": 72.32
+  },
+  "both": {
+   "scaling": "mean+bands, per night",
+   "alpha": 1000,
+   "validation": 72.84
+  }
+ },
+ "F4-C4-O2-C3|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 10,
+   "validation": 64.77
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 1000,
+   "validation": 73.91
+  },
+  "both": {
+   "scaling": "mean+spread+bands, per night",
+   "alpha": 1000,
+   "validation": 74.36
+  }
+ },
+ "F4-O2|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 10,
+   "validation": 62.55
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 1000,
+   "validation": 71.41
+  },
+  "both": {
+   "scaling": "mean+bands, per night",
+   "alpha": 100,
+   "validation": 72.3
+  }
+ },
+ "F4|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 10,
+   "validation": 58.88
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 100,
+   "validation": 70.09
+  },
+  "both": {
+   "scaling": "mean+spread+bands, per night",
+   "alpha": 100,
+   "validation": 71.09
+  }
+ },
+ "C4|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 10,
+   "validation": 59.56
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 1000,
+   "validation": 69.78
+  },
+  "both": {
+   "scaling": "mean+spread+bands, per night",
+   "alpha": 100,
+   "validation": 70.66
+  }
+ },
+ "O2|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 10,
+   "validation": 56.82
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 1000,
+   "validation": 66.35
+  },
+  "both": {
+   "scaling": "mean+spread+bands, per night",
+   "alpha": 1000,
+   "validation": 67.21
+  }
+ },
+ "C3|90": {
+  "bands": {
+   "scaling": "bands, per night",
+   "alpha": 100,
+   "validation": 59.95
+  },
+  "model": {
+   "scaling": "mean+spread, per night",
+   "alpha": 1000,
+   "validation": 68.53
+  },
+  "both": {
+   "scaling": "mean+spread+bands, global",
+   "alpha": 100,
+   "validation": 69.8
+  }
+ }
+}
