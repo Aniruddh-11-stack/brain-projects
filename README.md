@@ -1,115 +1,159 @@
 # Brain projects
 
-**What can a pretrained "brain model" read from a recording, and when is it worth using?**
+Can a computer tell what a person heard or saw, just from their brain activity?
+These three projects try it with a free AI model from Meta, on an ordinary laptop.
 
-Three projects on Meta's frozen [Universal Brain Model](https://github.com/facebookresearch/universal-brain),
-from easy to hard. They share one codebase and run on a laptop.
-
-| | Project | Status |
-|---|---|---|
-| 1 | [Two devices](#project-1-two-devices-one-model): which sound or pattern did the person get, from EEG or MEG? | **Done** |
-| 2 | Sleep staging: how few EEG channels and labelled nights are enough? | In progress |
-| 3 | Image search: which picture was the person looking at? | Planned |
+| | Project | Question | Status |
+|---|---|---|---|
+| 1 | [Sounds and patterns](#project-1-sounds-and-patterns) | Which sound or pattern did the person get? | **Done** |
+| 2 | Sleep stages | How little equipment do you need to track sleep? | In progress |
+| 3 | Image search | Which picture was the person looking at? | Planned |
 
 ---
 
-## Project 1: two devices, one model
+# Project 1: sounds and patterns
 
-> **Main finding.** The model helps most when labelled examples are scarce: **+15 points**
-> on EEG with 10 examples per class. With all the examples, simply averaging the signal
-> does almost as well (+0.7 points).
+**In one line:** Meta's model helps a lot when you have few examples to learn from, and
+only a little when you have plenty.
 
-![Accuracy of the Meta model, the averaged signal and the raw signal, for EEG and MEG, as sensors and training examples are removed](p1_two_devices/results/experiments.png)
+## Situation
 
-| Four-way accuracy (chance: 25%) | Averaged signal | Meta model (tiny) | Gain, points |
-|---|--:|--:|--:|
-| EEG, 10 examples per class | 38.7% | **53.9%** | **+15.2** |
-| EEG, all examples | 75.8% | 76.5% | +0.7 |
-| MEG, 10 examples per class | 64.3% | **69.3%** | **+5.0** |
-| MEG, all examples | 91.0% | 93.1% | +2.1 |
+Brain recordings are noisy, and labelled examples are slow and costly to collect. Meta
+released an AI model that had already learned from a huge number of brain recordings. The
+promise is that it needs fewer new examples. We wanted to see if that holds up.
 
-### The experiment
+We used a public recording of **one person**. 289 times, they got one of four things:
 
-One person hears a tone in the left or right ear, or sees a checkerboard on the left or
-right, 289 times in all. EEG (60 electrodes) and MEG (306 sensors) record at the same
-time. From the one second after each stimulus, we decode which of the four it was.
+- a tone in the **left** ear or the **right** ear
+- a checkerboard on the **left** or the **right**
 
-![Scalp maps of the average EEG and MEG response to each of the four stimuli](p1_two_devices/results/responses.png)
+Two devices recorded their brain at the same time:
 
-*The average response to each stimulus, at its strongest moment between 50 and 250 ms.
-The checkerboard responses are lopsided towards the back of the head, on the side opposite
-the pattern. The two tones look much more alike, above all on EEG. Head outlines are schematic.*
+| Device | What it measures | Sensors |
+|---|---|--:|
+| **EEG** | Electrical activity, with electrodes on the scalp | 60 |
+| **MEG** | Magnetic fields, with a large scanner around the head | 306 |
 
-### What gets confused
+This is the person's average brain response to each one:
 
-![Confusion tables for EEG and MEG, from the averaged signal and from the Meta model](p1_two_devices/results/confusions.png)
+![Head maps of the average EEG and MEG response to each of the four stimuli](p1_two_devices/results/responses.png)
 
-*Each row: of the trials with that stimulus, the percentage decoded as each of the four.*
+*Each circle is a head seen from above, nose at the top. Red and blue are opposite signs of
+the signal. The checkerboards light up the back of the head on the opposite side. The two
+tones look almost the same on EEG, so they should be harder to tell apart.*
 
-- **Sound or sight is the easy part.** From MEG, the model never took a tone for a
-  checkerboard or the reverse. All 20 of its mistakes were about the side.
-- **Left or right ear is the hard part on EEG**, as the maps suggest: about a quarter of
-  tones are given to the wrong ear.
+## Task
 
-### Other results
+From **one second** of brain activity, guess which of the four things happened. Guessing at
+random gets 25% right.
 
-- **Fewer electrodes cost little at first.** With the model, going from 60 EEG electrodes to
-  16 lowers accuracy from 76.5% to 72.5%. Two electrodes still give about 50%.
-- **EEG or MEG?** With 8 sensors or fewer EEG did better here; from 32 up, MEG did.
-- **It reproduces Meta's tutorial.** Raw-signal scores match on all 6 tests, and the
-  model's are within 2.1 points ([numbers](p1_two_devices/results/reproduce.json)).
+Then answer three questions:
 
-### How it works
+1. Does Meta's model beat a simple method?
+2. What happens with fewer examples to learn from?
+3. What happens with fewer sensors?
+
+## Action
 
 ```mermaid
 flowchart LR
-    A[Recording] --> B[Meta's<br>preprocessing]
-    B --> C[Keep some<br>sensors]
-    C --> D[Frozen model<br>5.3M parameters]
-    C --> E[Average in<br>50 ms steps]
-    D --> F[Same linear<br>classifier]
-    E --> F
-    F --> G[Score on separate<br>stretches of time]
+    A[1 second of<br>brain activity] --> B[Meta's model]
+    A --> C[Simple method:<br>average the signal]
+    B --> D[Same small<br>classifier]
+    C --> D
+    D --> E[Guess: which<br>of the four?]
 ```
 
-Three choices keep the comparison fair:
+1. **Checked our setup first.** We repeated Meta's own tutorial. The simple scores matched
+   on all 6 tests, and the model's were within 2.1 points.
+2. **Compared fairly.** Both methods feed the same small classifier, so any difference comes
+   from the model.
+3. **Kept the test honest.** We tested on parts of the recording that were kept apart from
+   the training parts.
+4. **Made it harder step by step,** by taking away examples, then sensors.
 
-1. **No overlap between training and test.** Stimuli come about every 0.75 s but windows
-   last 1 s, so shuffled trials would share signal. We test on separate stretches, with a gap.
-2. **A baseline that tries.** Averaging in 50 ms steps removes noise with no pretraining.
-   Against the raw signal alone, the model would look better than it is.
-3. **Sensors are removed before the model**, which mixes information across them, and are
-   chosen by position only, never by how well they decode.
+## Result
 
-### Limits
+### The model helps most when examples are few
 
-One person and 289 trials: this says nothing about how well it works across people. The
-bands in the first figure are the range over 5 random sensor layouts or training draws on
-the same trials, not confidence intervals. A gain of 0.7 points is about 2 trials.
+| Correct guesses (chance: 25%) | Simple method | Meta's model | Gain, points |
+|---|--:|--:|--:|
+| EEG, 10 examples of each | 38.7% | **53.9%** | **+15.2** |
+| EEG, all examples | 75.8% | 76.5% | +0.7 |
+| MEG, 10 examples of each | 64.3% | **69.3%** | **+5.0** |
+| MEG, all examples | 91.0% | 93.1% | +2.1 |
+
+![Accuracy of Meta's model, the averaged signal and the raw signal as sensors and examples are removed](p1_two_devices/results/experiments.png)
+
+*Higher is better. Blue is Meta's model and orange is the simple method. On the right, blue
+is well ahead when there are few examples, and the gap closes as examples are added.*
+
+### You can drop many electrodes
+
+Going from 60 EEG electrodes to 16 only lowers the model's score from 76.5% to 72.5%. Even
+2 electrodes give about 50%, twice as good as chance.
+
+### Left or right is harder than sound or sight
+
+![Tables of which stimuli get mistaken for which, for EEG and MEG](p1_two_devices/results/confusions.png)
+
+*Read along a row: when this happened, how often was each answer given? Dark squares on the
+diagonal are correct guesses.*
+
+With MEG, the model never mixed up a sound and a pattern. All 20 of its mistakes were left
+against right.
+
+### What this does not show
+
+It is **one person** and 289 trials, so we can't say how well it works on other people. A
+gain of 0.7 points is only about 2 trials. Project 2 tests people the model has never seen.
 
 ---
 
-## Run it
+<details>
+<summary><b>Run it yourself</b></summary>
 
-Needs Python 3.12 and [uv](https://docs.astral.sh/uv/). The data (1.6 GB) and the model
-(200 MB) download on first use. In PowerShell, from this folder:
+<br>
+
+You need Python 3.12 and [uv](https://docs.astral.sh/uv/). The recording (1.6 GB) and the
+model (200 MB) download on first use. In PowerShell, from this folder:
 
 ```powershell
 uv venv --python 3.12 .venv
 uv pip install --python .venv\Scripts\python.exe --torch-backend=auto universal-brain==0.1.1 scikit-learn matplotlib pytest
 $env:PYTHONPATH = "."
-.venv\Scripts\python.exe -m pytest -q tests
-.venv\Scripts\python.exe p1_two_devices\reproduce.py     # Meta's tutorial scores
+.venv\Scripts\python.exe p1_two_devices\reproduce.py     # repeat Meta's tutorial
 .venv\Scripts\python.exe p1_two_devices\experiments.py   # fewer sensors, fewer examples
-.venv\Scripts\python.exe p1_two_devices\plot.py          # first figure
-.venv\Scripts\python.exe p1_two_devices\figures.py       # the other two
+.venv\Scripts\python.exe p1_two_devices\plot.py          # accuracy chart
+.venv\Scripts\python.exe p1_two_devices\figures.py       # head maps and mistake tables
+.venv\Scripts\python.exe -m pytest -q tests              # checks
 ```
 
-On Windows, PyTorch has no Flash Attention, which the model picks on recent GPUs and then
-crashes. [`core/features.py`](core/features.py) switches it to its standard attention.
+</details>
+
+<details>
+<summary><b>Technical details</b></summary>
+
+<br>
+
+- **Model:** Universal Brain Model, tiny (5.3M parameters), frozen. The classifier is ridge
+  regression, its strength chosen inside the training data.
+- **Simple method:** the signal averaged in 50 ms steps. The chart also shows the raw signal.
+- **Splits:** 5 separate stretches of the recording, dropping 2 trials on each side. Trials
+  come about every 0.75 s but windows last 1 s, so shuffled trials would share signal.
+- **Fewer sensors:** removed before the model, which mixes sensors together. Chosen to spread
+  over the head, never by how well they decode.
+- **Shaded bands:** lowest to highest over 5 random sensor layouts or sets of examples, on
+  the same trials. They are not confidence intervals.
+- **Head maps:** strongest moment between 50 and 250 ms. Head outlines are schematic.
+- **Windows:** PyTorch has no Flash Attention there, and the model crashes on recent GPUs.
+  [`core/features.py`](core/features.py) switches it to standard attention.
+
+</details>
 
 ## Credits
 
-- Model: Banville et al., 2026, *Universal Brain Model* (Meta FAIR). Weights are
-  CC BY-NC 4.0: non-commercial use only, and not for diagnosis.
-- Data: the [MNE sample dataset](https://mne.tools/stable/documentation/datasets.html#sample).
+- **Model:** [Universal Brain Model](https://github.com/facebookresearch/universal-brain),
+  Banville et al., 2026 (Meta FAIR). The weights are for non-commercial use only
+  (CC BY-NC 4.0), and the model is not for diagnosis.
+- **Recording:** the [MNE sample dataset](https://mne.tools/stable/documentation/datasets.html#sample).
