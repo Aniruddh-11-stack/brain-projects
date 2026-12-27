@@ -1,8 +1,8 @@
-"""Download person 1's recordings, the photos, and the photo model (about 13 GB)."""
+"""Download person 1's recordings, the photos, and the photo model (about 13 GB), then unpack."""
 import http.client
 import time
 
-from core.things_data import FILES, download
+from core.things_data import FILES, download, unpack
 
 for name in FILES:
     for attempt in range(10):
@@ -14,6 +14,8 @@ for name in FILES:
             time.sleep(30)
     else:
         raise SystemExit(f"{name} could not be downloaded")
+    if name.endswith(".zip"):
+        unpack(name)
 
 from huggingface_hub import snapshot_download
 

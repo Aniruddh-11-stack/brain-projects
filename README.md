@@ -8,7 +8,7 @@ These three projects try it with a free AI model from Meta, on an ordinary lapto
 |---|---|---|---|
 | 1 | [Sounds and patterns](#project-1-sounds-and-patterns) | Which sound or pattern did the person get? | **Done** |
 | 2 | [Sleep stages](#project-2-sleep-stages) | How little equipment do you need to track sleep? | **Done** |
-| 3 | Image search | Which picture was the person looking at? | In progress |
+| 3 | [Image search](#project-3-image-search) | Which picture was the person looking at? | **Done** |
 
 ---
 
@@ -267,13 +267,139 @@ the night but jumps about more, because it judges each 30 seconds on its own.*
 
 ---
 
+# Project 3: image search
+
+**In one line:** after enough looks, brain activity often finds the right photo out of 200,
+but here a simple method did it better than Meta's model.
+
+## First, what does the data look like?
+
+One person sat through **4 sessions** of photos flashing by, **5 every second**, wearing a cap
+with 63 electrodes. Each photo shows one thing: a walnut, a ferry, a coat.
+
+| | Photos | Things shown | Looks at each photo |
+|---|--:|--:|--:|
+| **To learn from** | 16,540 | 1,654 | 4 |
+| **For the test** | 200 | 200 others | about 80 |
+
+Here is a bit over 2 seconds of the real recording:
+
+![Brain signal from five sensors while twelve photos flash by, and twenty looks at one photo with their average](p3_images/results/data.png)
+
+*Top: each line is a sensor at the back of the head, where vision is handled. Each upright line
+is a new photo. Bottom: the brain's reaction to the same photo differs a lot from look to look.
+Averaging the looks brings out what they share.*
+
+| One example | |
+|---|---|
+| **Input** | The second after a photo appears, from 63 electrodes |
+| **Answer** | Which of the 200 test photos it was |
+
+The next photo comes after only 0.2 seconds, so every example also contains the reaction to the
+four photos that follow.
+
+<sub>The photos may be used for research but not shared, so this page only gives their names.</sub>
+
+## Situation
+
+Projects 1 and 2 had a handful of fixed answers. Real life doesn't: you could be looking at
+anything. A useful system has to cope with things it was never taught.
+
+## Task
+
+Find the photo the person was looking at among **200 photos of things the computer never
+learned from**. A guess counts if the right photo is in the top five. Luck gets 2.5%.
+
+Then answer three questions:
+
+1. Can it be done at all?
+2. Does Meta's model beat a simple method?
+3. How many looks at a photo does it take?
+
+## Action
+
+```mermaid
+flowchart LR
+    A[1 second of<br>brain activity] --> B[Meta's model]
+    A --> C[Simple method:<br>the signal itself]
+    B --> D[Same small<br>translator]
+    C --> D
+    D --> E[Description of<br>the photo<br>in numbers]
+    E --> F[Rank the<br>200 photos by<br>how well they fit]
+```
+
+1. **Turned photos into numbers.** Another AI model describes every photo as a list of 1,024
+   numbers, so that similar photos get similar lists.
+2. **Learned to translate** brain activity into those numbers, from the learning photos.
+3. **Compared fairly.** Both methods use the same translator, and both got their settings
+   chosen the same way.
+4. **Tested at the end.** Settings were locked before the 200 test photos were scored.
+
+## Result
+
+### It works, and more looks help a lot
+
+| Right photo in the top five (luck: 2.5%) | Simple method | Meta's model | Gain, points |
+|---|--:|--:|--:|
+| 1 look | 12.6% | 14.2% | +1.7 |
+| 5 looks | 29.4% | 31.5% | +2.0 |
+| 20 looks | 50.8% | 48.6% | -2.2 |
+| 80 looks | **69.4%** | 58.0% | **-11.4** |
+
+![Scores of both methods as looks are added, and how often the first guess is right or the same kind of thing](p3_images/results/scores.png)
+
+*Left: higher is better. Blue is Meta's model and orange is the simple method. Right: what the
+first guess was.*
+
+With 80 looks, the simple method's very first guess was exactly right 28% of the time. Luck
+would give 0.5%.
+
+### Meta's model did not help here
+
+It was about 2 points ahead with 1 to 5 looks, level around 10 to 20, and clearly behind after
+that. Even the small lead is **not a clean win**. Meta trained the model on this same dataset,
+photos included, and did not keep the test part out. So it may have met these exact recordings
+before, and that can only have helped it.
+
+### Wrong guesses are often close
+
+We sorted the photos into animals, food and plants, clothing, vehicles and other objects. When
+the first guess was wrong, it was still the same kind of thing **54%** of the time with the
+simple method and 56% with the model. Luck would give about 23%.
+
+Eight test photos, drawn at random, with the simple method and all looks averaged:
+
+| Photo shown | The computer's first five guesses | Place of the right one |
+|---|---|--:|
+| sled | chime, metal detector, crib, **sled**, music box | 4 |
+| birthday cake | **birthday cake**, cashew, pie, glove, sandal | 1 |
+| balance beam | cart, dreidel, lamb, dagger, baseball bat | 7 |
+| jeep | golf cart, panther, **jeep**, buggy, cart | 3 |
+| cupcake | buggy, coffeemaker, treadmill, **cupcake**, vise | 4 |
+| crab | **crab**, mosquito, crumb, hoodie, spoon | 1 |
+| bassoon | treadmill, pocketknife, cruise ship, grasshopper, skateboard | 10 |
+| onion | stethoscope, **onion**, hoodie, spoon, tick | 2 |
+
+### What this does not show
+
+- **Not mind reading.** The computer picks from 200 photos it is given. It can't draw what
+  someone sees, and nobody tested what people imagine.
+- **Not one glance.** The good scores need the same photo shown dozens of times.
+- **Only one person.** It learned from and was tested on the same person. The dataset has nine
+  more, who may do better or worse.
+- **Not the last word on Meta's model.** This is its second-smallest version, used as it comes.
+  A larger one, or one adjusted to this task, could do better.
+
+---
+
 <details>
 <summary><b>Run it yourself</b></summary>
 
 <br>
 
 You need Python 3.12 and [uv](https://docs.astral.sh/uv/). Project 1's recording (1.6 GB) and
-the model (200 MB) download on first use. Project 2 needs 16 GB more. In PowerShell, from this folder:
+the model (200 MB) download on first use. Project 2 needs 16 GB more. Project 3 downloads 13 GB,
+unpacks to about 15 GB more, and needs an NVIDIA graphics card. In PowerShell, from this folder:
 
 ```powershell
 uv venv --python 3.12 .venv
@@ -293,6 +419,13 @@ $env:PYTHONPATH = "."
 .venv\Scripts\python.exe p2_sleep\experiments.py choose  # pick settings on 30 people
 .venv\Scripts\python.exe p2_sleep\experiments.py test    # score them on the other 31
 .venv\Scripts\python.exe p2_sleep\figures.py             # all charts
+
+# Project 3
+.venv\Scripts\python.exe p3_images\download.py           # recordings and photos; safe to stop and rerun
+.venv\Scripts\python.exe p3_images\process.py            # run both AI models
+.venv\Scripts\python.exe p3_images\experiments.py choose # pick settings on 330 things set aside
+.venv\Scripts\python.exe p3_images\experiments.py test   # score the 200 test photos
+.venv\Scripts\python.exe p3_images\figures.py            # all charts
 
 .venv\Scripts\python.exe -m pytest -q tests              # checks
 ```
@@ -335,7 +468,33 @@ $env:PYTHONPATH = "."
 - **All scores:** [`test.json`](p2_sleep/results/test.json) and
   [`validation.json`](p2_sleep/results/validation.json).
 
-**Both**
+**Project 3**
+
+- **Data:** THINGS-EEG2, person 1, 63 EEG channels. Pictures from the attention task are left out.
+- **Photo numbers:** DINOv2-large, layer 16 of 24, averaged over tokens, as in NeuralBench.
+- **Translator:** ridge regression from brain features to photo features. Candidates are ranked
+  by cosine similarity with its output.
+- **Features:** the frozen tiny model's tokens, or the prepared signal at 200 Hz. Both are
+  standardised with the mean and spread of the same session's learning photos.
+- **Settings:** the penalty, and full signal or 50 ms averages for the simple method, were chosen on
+  photos of 330 learning things set aside, using line-ups of 200. Those photos had 4 looks each,
+  so the settings suit few looks better than 80.
+- **Averaging looks:** the translator's outputs are averaged. For the simple method that equals
+  averaging the signal. For the model it does not, and giving it an averaged signal was not tried.
+- **Scores:** averages over 20 random picks of looks, the same for both methods. Intervals
+  resample the 200 photos.
+- **Uncertainty:** model minus simple method is +1.7 points with 1 look (95% interval 0.4 to 3.0),
+  +2.0 with 5 (0.3 to 3.8), -2.2 with 20 (-5.2 to 0.6) and -11.4 with 80 (-17.3 to -5.8).
+- **Both together:** 59.4% with 80 looks, still 10 points below the simple method alone.
+- **Seen before:** Meta's [pretraining settings](https://github.com/facebookresearch/universal-brain/blob/main/universal_brain/configs/eeg.yaml)
+  list THINGS-EEG2 (`Gifford2022Large`), and pretraining included predicting DINOv2 features of the
+  photos. The [model card](https://huggingface.co/facebook/universal-brain-tiny) says that test data
+  was held out only for each benchmark task's main dataset, which this one is not.
+- **Kinds of things:** sorted by hand from the names, before any result was seen.
+- **All scores:** [`test.json`](p3_images/results/test.json) and
+  [`validation.json`](p3_images/results/validation.json).
+
+**All projects**
 
 - **Windows:** PyTorch has no Flash Attention there, and the model crashes on recent GPUs.
   [`core/features.py`](core/features.py) switches it to standard attention.
@@ -350,3 +509,6 @@ $env:PYTHONPATH = "."
 - **Project 1 recording:** the [MNE sample dataset](https://mne.tools/stable/documentation/datasets.html#sample).
 - **Project 2 recordings:** [Haaglanden Medisch Centrum sleep staging database](https://physionet.org/content/hmc-sleep-staging/1.1/),
   Alvarez-Estevez and Rijsman, PhysioNet (CC BY 4.0).
+- **Project 3 recordings and photos:** [THINGS-EEG2](https://osf.io/3jk45/), Gifford et al., 2022
+  (CC BY 4.0; the photos are for research only). Photo numbers come from
+  [DINOv2](https://huggingface.co/facebook/dinov2-large) (Meta).
